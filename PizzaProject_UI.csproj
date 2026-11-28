@@ -46,16 +46,62 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="clsMainFormStyle.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="clsUIGenericsCode.cs" />
+    <Compile Include="frmMiniEditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMiniEditUser.Designer.cs">
+      <DependentUpon>frmMiniEditUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPizzaHisotry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPizzaHisotry.Designer.cs">
+      <DependentUpon>frmPizzaHisotry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainForm.Designer.cs">
+      <DependentUpon>frmMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserSettings.Designer.cs">
+      <DependentUpon>frmUserSettings.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="UserInfoCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserInfoCard.Designer.cs">
+      <DependentUpon>UserInfoCard.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMiniEditUser.resx">
+      <DependentUpon>frmMiniEditUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPizzaHisotry.resx">
+      <DependentUpon>frmPizzaHisotry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMainForm.resx">
+      <DependentUpon>frmMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserSettings.resx">
+      <DependentUpon>frmUserSettings.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -66,6 +112,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="UserInfoCard.resx">
+      <DependentUpon>UserInfoCard.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -78,6 +127,16 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pizza_logic\Pizza_logic.csproj">
+      <Project>{f19baac9-eb67-403e-9995-cbb0d2f7cdd9}</Project>
+      <Name>Pizza_logic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Pizza_SolutionItem\Pizza_SolutionItem.csproj">
+      <Project>{aeb943a5-112c-4ab6-bed6-dead2b4aba6b}</Project>
+      <Name>Pizza_SolutionItem</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

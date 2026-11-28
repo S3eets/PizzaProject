@@ -75,6 +75,9 @@
             this.ntfyOrderPizza = new System.Windows.Forms.NotifyIcon(this.components);
             this.nudNumberOfPizza = new System.Windows.Forms.NumericUpDown();
             this.lblNumberOfPizza = new System.Windows.Forms.Label();
+            this.btnUserSettings = new System.Windows.Forms.Button();
+            this.bntPizzaHisotry = new System.Windows.Forms.Button();
+            this.btnLogout = new System.Windows.Forms.Button();
             this.gbBoxSize.SuspendLayout();
             this.gbCrust.SuspendLayout();
             this.gbToppings.SuspendLayout();
@@ -688,12 +691,54 @@
             this.lblNumberOfPizza.TabIndex = 35;
             this.lblNumberOfPizza.Text = "Select number of pizzas that you want";
             // 
+            // btnUserSettings
+            // 
+            this.btnUserSettings.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnUserSettings.Font = new System.Drawing.Font("Rubik SemiBold", 12F, System.Drawing.FontStyle.Bold);
+            this.btnUserSettings.ForeColor = System.Drawing.Color.Brown;
+            this.btnUserSettings.Location = new System.Drawing.Point(793, 30);
+            this.btnUserSettings.Name = "btnUserSettings";
+            this.btnUserSettings.Size = new System.Drawing.Size(128, 44);
+            this.btnUserSettings.TabIndex = 36;
+            this.btnUserSettings.Text = "User Settings";
+            this.btnUserSettings.UseVisualStyleBackColor = true;
+            this.btnUserSettings.Click += new System.EventHandler(this.btnUserSettings_Click);
+            // 
+            // bntPizzaHisotry
+            // 
+            this.bntPizzaHisotry.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.bntPizzaHisotry.Font = new System.Drawing.Font("Rubik SemiBold", 12F, System.Drawing.FontStyle.Bold);
+            this.bntPizzaHisotry.ForeColor = System.Drawing.Color.Brown;
+            this.bntPizzaHisotry.Location = new System.Drawing.Point(793, 80);
+            this.bntPizzaHisotry.Name = "bntPizzaHisotry";
+            this.bntPizzaHisotry.Size = new System.Drawing.Size(128, 43);
+            this.bntPizzaHisotry.TabIndex = 37;
+            this.bntPizzaHisotry.Text = "Order History";
+            this.bntPizzaHisotry.UseVisualStyleBackColor = true;
+            this.bntPizzaHisotry.Click += new System.EventHandler(this.bntLogHisotry_Click);
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnLogout.Font = new System.Drawing.Font("Rubik SemiBold", 12F, System.Drawing.FontStyle.Bold);
+            this.btnLogout.ForeColor = System.Drawing.Color.Brown;
+            this.btnLogout.Location = new System.Drawing.Point(12, 12);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(85, 44);
+            this.btnLogout.TabIndex = 38;
+            this.btnLogout.Text = "Logout";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
             // frmMakeYourPizza
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Gainsboro;
-            this.ClientSize = new System.Drawing.Size(933, 588);
+            this.ClientSize = new System.Drawing.Size(930, 589);
+            this.Controls.Add(this.btnLogout);
+            this.Controls.Add(this.bntPizzaHisotry);
+            this.Controls.Add(this.btnUserSettings);
             this.Controls.Add(this.lblNumberOfPizza);
             this.Controls.Add(this.nudNumberOfPizza);
             this.Controls.Add(this.pnlAllContent);
@@ -771,6 +816,9 @@
         private System.Windows.Forms.NotifyIcon ntfyOrderPizza;
         private System.Windows.Forms.NumericUpDown nudNumberOfPizza;
         private System.Windows.Forms.Label lblNumberOfPizza;
+        private System.Windows.Forms.Button btnUserSettings;
+        private System.Windows.Forms.Button bntPizzaHisotry;
+        private System.Windows.Forms.Button btnLogout;
     }
 }
 

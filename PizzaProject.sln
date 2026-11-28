@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36705.20 d17.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaProject", "PizzaProject.csproj", "{943A459C-DDD9-472F-99EA-C0E0FCE2217F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaProject_UI", "PizzaProject_UI.csproj", "{943A459C-DDD9-472F-99EA-C0E0FCE2217F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pizza_logic", "..\Pizza_logic\Pizza_logic.csproj", "{F19BAAC9-EB67-403E-9995-CBB0D2F7CDD9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pizza_DataBase", "..\Pizza_DataBase\Pizza_DataBase.csproj", "{B1E49BD9-ED0F-4716-8887-724013568428}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pizza_SolutionItem", "..\Pizza_SolutionItem\Pizza_SolutionItem.csproj", "{AEB943A5-112C-4AB6-BED6-DEAD2B4ABA6B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{943A459C-DDD9-472F-99EA-C0E0FCE2217F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{943A459C-DDD9-472F-99EA-C0E0FCE2217F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{943A459C-DDD9-472F-99EA-C0E0FCE2217F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F19BAAC9-EB67-403E-9995-CBB0D2F7CDD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F19BAAC9-EB67-403E-9995-CBB0D2F7CDD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F19BAAC9-EB67-403E-9995-CBB0D2F7CDD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F19BAAC9-EB67-403E-9995-CBB0D2F7CDD9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1E49BD9-ED0F-4716-8887-724013568428}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1E49BD9-ED0F-4716-8887-724013568428}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1E49BD9-ED0F-4716-8887-724013568428}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1E49BD9-ED0F-4716-8887-724013568428}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEB943A5-112C-4AB6-BED6-DEAD2B4ABA6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEB943A5-112C-4AB6-BED6-DEAD2B4ABA6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEB943A5-112C-4AB6-BED6-DEAD2B4ABA6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEB943A5-112C-4AB6-BED6-DEAD2B4ABA6B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
