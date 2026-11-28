@@ -1,8 +1,11 @@
 # PizzaProject
 
 - details:
-    WinForm APP. using C#.net linked with SQL with ADO.net
-    We have login,Order, User Settings, Order Log Screens linked with SQL DB.
+  - WinForm APP. using C#.net linked with SQL with ADO.net
+  - We have login, Order, User Settings, Order Log Screens linked with SQL DB.
+
+- NOTE: your the solution need SQL Engine to work.
+  - In next verstions you could see it without download Engine spreatly.
 
 <p align="center">
   <img width="931" src="https://github.com/user-attachments/assets/a8b4e7ae-2e8c-4661-8b96-9b9e9ef04837" />
